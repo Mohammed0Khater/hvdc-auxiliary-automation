@@ -1,5 +1,4 @@
-\
-name: Python reference-model tests
+﻿name: Python reference-model tests
 
 on:
   push:
