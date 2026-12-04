@@ -1,4 +1,4 @@
-\
+
 # Start Here – Your first three sessions
 
 This repository is a guided engineering laboratory, not a one-click finished solution. Work in sequence.
