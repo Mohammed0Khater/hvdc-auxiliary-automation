@@ -1,4 +1,4 @@
-\
+﻿\
 """Reference model for one simulated cooling-water pump.
 
 This is not PLC firmware and not a safety function. It is a small Python model
@@ -58,7 +58,9 @@ class PumpController:
         try:
             self.fault_mode = FaultMode(fault_mode)
         except ValueError as exc:
-            raise ValueError("Fault mode must be 0 (healthy), 1 (no feedback), or 2 (unavailable).") from exc
+            raise ValueError(
+                "Fault mode must be 0 (healthy), 1 (no feedback), or 2 (unavailable)."
+            ) from exc
 
     def tick(self, elapsed_seconds: float = 1.0) -> PumpState:
         """Advance the simulation; elapsed time must be positive."""
@@ -135,3 +137,4 @@ class PumpController:
             "flow_m3h": s.flow_m3h,
             "outlet_temperature_c": s.outlet_temperature_c,
         }
+

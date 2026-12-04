@@ -1,5 +1,4 @@
-\
-import pytest
+﻿import pytest
 
 from aas_sim.pump_controller import FaultMode, PumpCommand, PumpController
 
