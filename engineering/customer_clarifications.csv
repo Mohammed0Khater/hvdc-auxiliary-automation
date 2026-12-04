@@ -1,0 +1,8 @@
+﻿ID,Question,Reason,Training_Assumption,Status
+CR-001,What is the cooling pump redundancy philosophy?,Defines duty/standby sequence,"P-101 duty, P-102 standby for this simulation",Open
+CR-002,Which system owns AC changeover logic?,Defines control boundary,PLC simulates a transfer request only,Open
+CR-003,What is the alarm priority/acknowledgement philosophy?,Defines HMI alarms,High/Medium priorities are used as examples only,Open
+CR-004,Which protocol is required for fire-system integration?,Defines supplier interface,Read-only simulated digital signals,Open
+CR-005,What is the response to communication loss?,Defines degraded behaviour,Show bad/stale data and alarm,Open
+CR-006,What operator modes are required?,Defines command permissions,Add local/remote and manual/auto in later phase,Open
+CR-007,What are customer FAT acceptance criteria?,Defines acceptance,Use the training FAT matrix as illustrative criteria,Open

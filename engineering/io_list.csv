@@ -1,0 +1,16 @@
+﻿Tag,Description,Equipment,Signal_Type,Direction,Unit,Phase,Notes
+P101_START_OUTPUT,Pump start output,P-101,DO,PLC to equipment,BOOL,1,Training PLC output coil
+P101_RUN_STATUS,Pump running status,P-101,DO/status,PLC to HMI,BOOL,1,Simulated status coil; later replace with physical DI feedback
+P101_EQUIPMENT_FAULT,Equipment fault/unavailable,P-101,DO/status,PLC to HMI,BOOL,1,Simulation status output
+P101_START_FAILED,Start failed latch,P-101,DO/status,PLC to HMI,BOOL,1,PLC status output
+P101_AVAILABLE,Equipment available,P-101,DO/status,PLC to HMI,BOOL,1,PLC status output
+P101_COMMAND,Operator command,P-101,HMI command,HMI to PLC,UINT,1,"0=STOP, 1=START, 2=RESET"
+CW_FLOW_X10,Cooling flow x10,CW-SIM-001,Register,PLC to HMI,0.1 m3/h,1,Display raw value divided by 10
+CW_OUTLET_TEMP_X10,Cooling outlet temperature x10,CW-SIM-002,Register,PLC to HMI,0.1 degC,1,Display raw value divided by 10
+P101_FAULT_MODE,Simulation fault selector,P-101,HMI command,HMI to PLC,UINT,1,"0=healthy, 1=no feedback, 2=unavailable; simulation only"
+P102_RUN_STATUS,Standby pump running status,P-102,DI/status,Field to PLC,BOOL,2,To implement
+ROOM_TEMP_X10,Room temperature x10,HVAC-SIM-001,AI,Field to PLC,0.1 degC,3,To implement
+AC1_HEALTHY,Normal supply healthy,AC-IN-1,DI,Field to PLC,BOOL,4,To implement
+DC_BUS_VOLTAGE_X10,DC bus voltage x10,DC-BAT-1,AI,Field to PLC,0.1 V,4,To implement
+FIRE_ALARM,Fire alarm input,FIRE-001,DI,External to PLC,BOOL,5,Monitoring only
+WATER_LEAK,Water leak input,LEAK-001,DI,External to PLC,BOOL,5,Monitoring only

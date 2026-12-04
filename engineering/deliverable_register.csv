@@ -1,0 +1,12 @@
+﻿Deliverable_ID,Description,Revision,Status,Evidence_or_Path
+DOC-001,Customer Requirements Specification,A,Draft,docs/02_CUSTOMER_REQUIREMENTS.md
+DOC-002,System Architecture,A,Draft,docs/04_SYSTEM_ARCHITECTURE.md
+DOC-003,Functional Design Specification,A,Draft,docs/03_FUNCTIONAL_DESIGN.md
+DOC-004,Equipment Register,A,Draft,engineering/equipment_register.csv
+DOC-005,I/O List,A,Draft,engineering/io_list.csv
+DOC-006,Modbus Register Map,A,Draft,engineering/modbus_register_map.csv
+DOC-007,Alarm List,A,Draft,engineering/alarm_list.csv
+DOC-008,Communication Design,A,Draft,docs/05_COMMUNICATION_DESIGN.md
+DOC-009,FAT Procedure,A,Draft,docs/06_FAT_PROCEDURE.md
+DOC-010,SAT Procedure,A,Draft,docs/07_SAT_PROCEDURE.md
+DOC-011,Handover Report,A,Template,docs/08_HANDOVER_TEMPLATE.md

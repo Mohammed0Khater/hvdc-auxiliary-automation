@@ -1,0 +1,10 @@
+﻿Offset_Zero_Based,Modbus_Area,PLC_Location,Tag,Data_Type,Access,Scaling_or_Encoding,Meaning
+0,Coil,%QX0.0,P101_START_OUTPUT,BOOL,Read,1,PLC start output
+1,Coil,%QX0.1,P101_RUNNING,BOOL,Read,1,Simulated running state
+2,Coil,%QX0.2,P101_EQUIPMENT_FAULT,BOOL,Read,1,Simulated equipment fault
+3,Coil,%QX0.3,P101_START_FAILED,BOOL,Read,1,Latched start failure
+4,Coil,%QX0.4,P101_AVAILABLE,BOOL,Read,1,Equipment availability
+0,Holding Register,%QW0,P101_COMMAND,UINT,Read/write,0=STOP;1=START;2=RESET,Operator command
+1,Holding Register,%QW1,CW_FLOW_X10,UINT,Read,Raw / 10,Cooling flow
+2,Holding Register,%QW2,CW_OUTLET_TEMP_X10,UINT,Read,Raw / 10,Outlet temperature
+3,Holding Register,%QW3,P101_FAULT_MODE,UINT,Read/write,0=healthy;1=no feedback;2=unavailable,Simulation fault selection

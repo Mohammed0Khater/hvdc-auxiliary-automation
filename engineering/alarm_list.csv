@@ -1,0 +1,11 @@
+﻿Alarm_ID,Tag,Description,Priority,Trigger,Reset_or_Clear_Condition,Phase
+ALM-001,P101_EQUIPMENT_FAULT,P-101 unavailable / equipment fault,High,Fault mode = 2,Fault mode returns to 0,1
+ALM-002,P101_START_FAILED,P-101 failed to start,High,No running feedback after 5 s,Fault cleared and reset requested,1
+ALM-003,CW_LOW_FLOW,Cooling flow low,High,Future threshold comparison,Flow restored,2
+ALM-004,COOLING_HIGH_TEMP,Cooling outlet temperature high,High,Future threshold comparison,Temperature normal,2
+ALM-005,VENT_HIGH_TEMP,Equipment-room temperature high,Medium,Future threshold comparison,Temperature normal,3
+ALM-006,AC_NORMAL_LOSS,Normal AC source unavailable,High,Normal source healthy = FALSE,Source restored,4
+ALM-007,DC_LOW_VOLTAGE,DC bus undervoltage,High,Future threshold comparison,Voltage restored,4
+ALM-008,FIRE_ALARM,External fire alarm,High,External fire alarm input = TRUE,External system clears alarm,5
+ALM-009,WATER_LEAK,Water leakage detected,Medium,Leak input = TRUE,Leak input clears,5
+ALM-010,PLC_COMM_LOSS,PLC communication loss,High,Communication timeout,Communication restored,Integration

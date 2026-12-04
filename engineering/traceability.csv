@@ -1,0 +1,9 @@
+﻿Requirement_ID,Design_Reference,Implementation_Reference,Test_ID,Test_Result
+REQ-001,docs/03_FUNCTIONAL_DESIGN.md,plc/MAIN.st,FAT-001,Not tested
+REQ-002,docs/03_FUNCTIONAL_DESIGN.md,plc/MAIN.st; FUXA tag P101_COMMAND,FAT-002,Not tested
+REQ-003,docs/03_FUNCTIONAL_DESIGN.md,plc/MAIN.st,FAT-004,Not tested
+REQ-004,docs/03_FUNCTIONAL_DESIGN.md,plc/MAIN.st,FAT-005,Not tested
+REQ-005,docs/03_FUNCTIONAL_DESIGN.md,plc/MAIN.st,FAT-006,Not tested
+REQ-006,docs/03_FUNCTIONAL_DESIGN.md,plc/MAIN.st,FAT-007; FAT-008,Not tested
+REQ-007,engineering/io_list.csv,plc/MAIN.st; FUXA tags,FAT-009,Not tested
+REQ-016,docs/05_COMMUNICATION_DESIGN.md,FUXA/Modbus connection handling,FAT-010,Not tested

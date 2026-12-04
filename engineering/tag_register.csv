@@ -1,0 +1,10 @@
+﻿Tag,Description,Data_Type,Engineering_Unit,Source,HMI_Access,Phase
+P101_START_OUTPUT,P-101 PLC start output,BOOL,-,PLC,Read only,1
+P101_RUNNING,P-101 running status,BOOL,-,PLC simulated status,Read only,1
+P101_EQUIPMENT_FAULT,P-101 unavailable/fault status,BOOL,-,PLC simulation,Read only,1
+P101_START_FAILED,P-101 start failure latch,BOOL,-,PLC,Read only,1
+P101_AVAILABLE,P-101 available status,BOOL,-,PLC,Read only,1
+P101_COMMAND,P-101 operator command,UINT,enum,HMI,Read/write,1
+CW_FLOW_X10,"Cooling flow, scaled by 10",UINT,0.1 m3/h,PLC simulation,Read only,1
+CW_OUTLET_TEMP_X10,"Outlet temperature, scaled by 10",UINT,0.1 degC,PLC simulation,Read only,1
+P101_FAULT_MODE,P-101 simulator fault selector,UINT,enum,HMI simulator,Read/write,1

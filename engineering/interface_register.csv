@@ -1,0 +1,9 @@
+﻿Interface_ID,Provider,Consumer,Information,Protocol_or_Mechanism,Phase,Status
+IF-001,OpenPLC Runtime,FUXA,PLC status and process values,Modbus TCP server,1,To configure
+IF-002,FUXA,OpenPLC Runtime,Operator command and simulation fault selector,Modbus TCP holding registers,1,To configure
+IF-003,Cooling field devices (simulated),PLC,Pump status and process measurements,Internal simulation in phase 1,1,Training simplification
+IF-004,HVAC system (simulated),PLC,Fan status and room temperature,Future simulated I/O,3,Planned
+IF-005,AC auxiliary system (simulated),PLC,Source health and voltage,Future simulated I/O,4,Planned
+IF-006,DC auxiliary system (simulated),PLC,Battery voltage and charger state,Future simulated I/O,4,Planned
+IF-007,External fire system (simulated),PLC,Fire alarm and system fault,Future read-only signal,5,Planned
+IF-008,OPC UA telemetry server,OPC UA client/HMI,Structured telemetry,OPC UA TCP,Optional,Planned

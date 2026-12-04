@@ -1,0 +1,13 @@
+﻿WBS_ID,Work_Package,Activities,Deliverable,Status
+1.0,Project initiation,Define scope and requirements,Requirements specification,In progress
+1.1,Requirements,Review and clarify customer expectations,Requirements register,In progress
+2.0,System design,Develop logical architecture,Architecture diagram/document,Planned
+2.1,Equipment engineering,Define equipment objects and signals,Equipment register and I/O list,Draft
+2.2,Communication engineering,Define interfaces and register map,Communication design,Draft
+3.0,PLC implementation,Develop and verify pump control logic,PLC project,Planned
+3.1,Simulation,Run reference model and create fault scenarios,Python simulation,Ready
+3.2,SCADA,"Create FUXA device, tags and views",FUXA project,Planned
+3.3,Integration,Connect PLC and SCADA over Modbus TCP,Integration evidence,Planned
+4.0,Verification,Execute FAT test cases,FAT report,Planned
+4.1,Defect management,"Record, resolve and re-test defects",Defect register,Planned
+5.0,Handover,Complete as-tested documentation,Handover pack,Planned

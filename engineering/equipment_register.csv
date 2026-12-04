@@ -1,0 +1,11 @@
+﻿Equipment_ID,Description,System,Type,Redundancy,Control_Mode,Status
+P-101,Cooling duty pump,Cooling,Motor,Primary,Manual/Automatic,Phase 1
+P-102,Cooling standby pump,Cooling,Motor,Standby,Manual/Automatic,Phase 2
+FAN-201,Main ventilation fan,HVAC,Motor,Primary,Manual/Automatic,Phase 3
+FAN-202,Backup ventilation fan,HVAC,Motor,Standby,Manual/Automatic,Phase 3
+AC-IN-1,Normal AC auxiliary supply,AC,Supply source,Primary,Monitoring,Phase 4
+AC-IN-2,Backup AC auxiliary supply,AC,Supply source,Standby,Simulated transfer,Phase 4
+DC-BAT-1,DC battery bank,DC,Battery,Primary,Monitoring,Phase 4
+DC-CHG-1,DC battery charger,DC,Charger,Primary,Monitoring,Phase 4
+FIRE-001,External fire-system interface,Fire,Alarm interface,External,Monitoring only,Phase 5
+LEAK-001,Water leakage detector,Water,Sensor,External,Monitoring only,Phase 5
