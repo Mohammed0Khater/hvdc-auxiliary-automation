@@ -1,0 +1,21 @@
+[00:49:16] FAT-001 | PASS | Issue STOP command | Actual: START_OUT=False, RUN=False
+[00:49:17] FAT-002 | PASS | Issue START while healthy | Actual: START_OUT=True, RUN=True, FLOW=850
+[00:49:18] FAT-003 | PASS | Issue STOP after running | Actual: START_OUT=False, RUN=False
+[00:49:18] FAT-004 | PASS | Fault mode 2 + START | Actual: START_OUT=False, FAULT=True, AVAIL=False
+[00:49:19] FAT-005 | PASS | Fault mode 1 + START (pre-timeout) | Actual: START_OUT=True, RUN=False
+[00:49:24] FAT-006 | PASS | Observe after 5s timeout | Actual: START_OUT=False, START_FAILED=True
+[00:49:25] FAT-007 | PASS | RESET while fault mode 1 | Actual: START_FAILED=True
+[00:49:25] FAT-008 | PASS | Clear fault mode + RESET | Actual: START_FAILED=False, AVAIL=True
+[00:49:27] FAT-009 | PASS | Process values scaled (FLOW=850, TEMP=325) | Actual: FLOW_X10=850, TEMP_X10=325
+[00:49:29] FAT-011 | PASS | P101 unavail -> P102 auto changeover | Actual: P101_RUN=False, P102_OUT=True, P102_RUN=True
+[00:49:30] FAT-012 | PASS | Auto changeover inhibited | Actual: P102_OUT=False, COOLING_UNAVAIL=True
+[00:49:38] FAT-013 | PASS | P101 timeout -> P102 changeover | Actual: t5.5s(P101_FAIL=True,P102_OUT=True,AUTO_EN=True), t7.5s(P102_RUN=True)
+[00:49:40] FAT-014 | PASS | Both pumps unavailable | Actual: P101_RUN=False, P102_RUN=False, UNAVAIL=True
+[00:49:42] FAT-015 | PASS | Vent hysteresis 30C/28C | Actual: 30C_RUN=True, 28.5C_RUN=True, 27.9C_RUN=False
+[00:49:44] FAT-016 | PASS | High temp + FAN201 fault -> FAN202 | Actual: HIGH_TEMP=True, F201_RUN=False, F202_RUN=True
+[00:49:45] FAT-017 | PASS | Both fans unavailable | Actual: VENT_UNAVAIL=True
+[00:49:47] FAT-018 | PASS | AC normal fail -> backup & restore | Actual: LOSS=True, BKP_SUP=True, NORM_RESTORED=True
+[00:49:50] FAT-019 | PASS | AC transfer timeout (>3s) | Actual: TRANSFER_FAILED=True, BKP_SUP=False
+[00:49:51] FAT-020 | PASS | AC both sources fail | Actual: NORM_OK=False, BKP_OK=False, VOLTS=[0, 0]
+[00:49:53] FAT-021 | PASS | DC low volt + ACK + clear | Actual: ALM_UNACK=True, AFTER_ACK_UNACK=False, CLEARED_LOW_V=False
+[00:49:53] FAT-022 | PASS | Fire & Water safety modes 1/2/3 | Actual: M1=[True, False, False, True, False], M2=[False, True, False, False, False], M3=[False, False, True, False, True]

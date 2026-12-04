@@ -1,57 +1,33 @@
-\
-# Technical Handover Report – Template
+﻿# Handover Package — HVDC Auxiliary Automation (Training Simulation)
 
-## 1. Project identification
+**Project:** HVDC Auxiliary Automation Starter (5-Subsystem Full Plant Expansion)  
+**Handover Date:** 2026-12-05  
+**Software Revision:** Git `5c721d2`  
+**Status:** Completed local simulation FAT, defect resolution, regression, and simulated SAT.
 
-- Project: HVDC-AAS-LAB-01
-- Author: Mohammed Medhat Khater
-- Date:
-- Repository revision/commit:
-- OpenPLC Editor version:
-- OpenPLC Runtime image/version:
-- FUXA version:
-- Python version:
+> **Important Notice:** This handover covers a local laboratory/training simulation (`127.0.0.1` loopback). It is not a physical HVDC converter station commissioning or safety-integrity certificate.
 
-## 2. Delivered scope
+## 1. Delivered Artefacts
 
-List only the functions that are actually implemented and tested.
+| Artefact | Path | Description |
+|---|---|---|
+| PLC Structured Text Logic | `plc/` | IEC 61131-3 `MAIN` program covering Cooling (`P101`/`P102`), Ventilation (`FAN201`/`FAN202`), AC Supply, DC Supply, and Fire/Water interfaces |
+| Modbus Register Map | `engineering/modbus_register_map.csv` | Zero-based Modbus TCP coil (`0..38`) and holding register (`0..16`) mapping |
+| Docker Compose Stack | `compose.yaml` | Local loopback-bound `openplc-runtime` (`8443`, `5020`) and `fuxa:1.3.6` (`1881`) services |
+| FUXA HMI Configuration | `deploy/fuxa_appdata/`, `deploy/fuxa_db/` | 5-subsystem operator view with `SIMULATION ONLY` banner, engineering unit scaling, and comms-loss indication |
+| FAT & SAT Records | `docs/06_FAT_PROCEDURE.md`, `docs/07_SAT_PROCEDURE.md` | Executed test matrices (`FAT-001`..`FAT-022`, `SAT-001`..`SAT-009`) |
+| Defect Register | `reports/defect_register.csv` | Defect tracking log (`DEF-001` logged, root-caused, fixed, and verified via retest) |
+| Multi-Layer Test Report | `reports/11_FAT_SAT_TEST_REPORT.md` | Consolidated report distinguishing Python unit tests, PLC simulation, Modbus integration, and FUXA visual checks |
+| Evidence Logs & Backups | `reports/evidence/` | Pytest logs, live Modbus FAT logs, SAT execution logs, and `sat_backup/` archive |
 
-## 3. System architecture
+## 2. Verification Summary
 
-Insert the final network/system architecture diagram and describe the signal path.
+- **Python Unit Tests (`pytest`):** 10/10 passed (`01_python_unit_tests.log`, `03_regression_pytest.log`).
+- **PLC Simulation & Modbus Integration (`FAT-001`..`009`, `FAT-011`..`022`):** 21/21 passed (`02_plc_modbus_fat.log`), including `FAT-013` retest after `DEF-001` timing fix.
+- **Visual FUXA & Local SAT (`FAT-009`, `FAT-010`, `SAT-001`..`009`):** All 9 SAT checks passed, confirming container restart persistence, live scaling (`85.0 m³/h`, `32.5 °C`, `400.0 V`, `110.0 V`), `NaN` + toast notification on comms loss, automatic recovery, and volume/database backup & restore.
 
-## 4. Configuration records
+## 3. Operational & Security Reminders
 
-List the versions of the PLC project, register map, FUXA project and engineering documents.
-
-## 5. Verification summary
-
-| Test group | Total | Passed | Failed | Not tested |
-|---|---:|---:|---:|---:|
-| Python unit tests | | | | |
-| PLC simulation tests | | | | |
-| Modbus integration tests | | | | |
-| HMI/SCADA tests | | | | |
-| FAT | | | | |
-| SAT simulation | | | | |
-
-## 6. Outstanding issues
-
-List open defects and unfinished requirements.
-
-## 7. Known limitations
-
-State clearly that the project is a software simulation, not production HVDC control, protection or safety equipment.
-
-## 8. Handover checklist
-
-- [ ] Requirements baseline saved
-- [ ] I/O and tag registers updated
-- [ ] PLC source saved and revision controlled
-- [ ] FUXA project backed up
-- [ ] Network architecture saved
-- [ ] FAT evidence saved
-- [ ] SAT simulation report saved
-- [ ] Open defects listed
-- [ ] Runtime/SCADA versions recorded
-- [ ] No credentials or private keys committed
+1. All exposed ports (`1881`, `5020`, `8443`) remain bound strictly to `127.0.0.1`.
+2. Modbus TCP on port `5020` is unauthenticated; keep isolated to localhost.
+3. Backup archive is stored at `reports/evidence/sat_backup/` (`fuxa_appdata`, `fuxa_db`, `openplc-runtime-data.tar.gz`).

@@ -17,3 +17,9 @@ deploy/fuxa_appdata/
 deploy/fuxa_images/
 reports/evidence/private/
 reports/pcap/*.pcapng
+
+opcua/certs/
+
+reports/evidence/sat_backup/
+
+!reports/evidence/*.log

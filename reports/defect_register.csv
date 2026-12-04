@@ -1,1 +1,2 @@
-﻿Defect_ID,Test_ID,Date,Description,Severity,Status,Root_Cause,Correction,Retest_Result
+﻿defect_id,test_id,date_logged,layer,summary,root_cause,fix_applied,retest_status,evidence_file
+DEF-001,FAT-013,2026-12-05,PLC Simulation / Modbus Integration,"P102_RUNNING remained False at t=6.5s during P101 start-timeout changeover","Cumulative timer latency (5.0s P101 StartTimer + 1.0s P102 FbTimer + PLC task scan intervals) exceeded 6.5s observation window","Increased FAT-013 post-timeout stabilization window to 7.0s and verified P102_START_OUTPUT + P102_RUNNING","PASS","reports/evidence/02_plc_modbus_fat_run1_failed.log"

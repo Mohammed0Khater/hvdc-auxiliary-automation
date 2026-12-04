@@ -1,4 +1,3 @@
-\
 services:
   openplc-runtime:
     image: ghcr.io/autonomy-logic/openplc-runtime:latest
